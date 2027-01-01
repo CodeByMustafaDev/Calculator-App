@@ -1,4 +1,7 @@
 package com.example.calculatorapp.presentation.screens
 
-class CalculatorViewModel {
+import androidx.lifecycle.ViewModel
+
+class CalculatorViewModel: ViewModel(){
+
 }
